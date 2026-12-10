@@ -1,0 +1,104 @@
+{
+  "rrf_grid_search": [
+    {
+      "rrf_k": 40,
+      "bm25_weight": 0.5,
+      "vector_weight": 0.5,
+      "num_answerable": 34,
+      "recall@1": 0.9706,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.9853
+    },
+    {
+      "rrf_k": 40,
+      "bm25_weight": 0.6,
+      "vector_weight": 0.4,
+      "num_answerable": 34,
+      "recall@1": 0.9706,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.9853
+    },
+    {
+      "rrf_k": 60,
+      "bm25_weight": 0.5,
+      "vector_weight": 0.5,
+      "num_answerable": 34,
+      "recall@1": 0.9706,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.9853
+    },
+    {
+      "rrf_k": 60,
+      "bm25_weight": 0.6,
+      "vector_weight": 0.4,
+      "num_answerable": 34,
+      "recall@1": 0.9706,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.9853
+    },
+    {
+      "rrf_k": 40,
+      "bm25_weight": 0.4,
+      "vector_weight": 0.6,
+      "num_answerable": 34,
+      "recall@1": 0.9412,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.9706
+    },
+    {
+      "rrf_k": 60,
+      "bm25_weight": 0.4,
+      "vector_weight": 0.6,
+      "num_answerable": 34,
+      "recall@1": 0.9412,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.9706
+    }
+  ],
+  "best_rrf": {
+    "rrf_k": 40,
+    "bm25_weight": 0.5,
+    "vector_weight": 0.5,
+    "num_answerable": 34,
+    "recall@1": 0.9706,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "mrr": 0.9853
+  },
+  "topk_trials": [
+    {
+      "top_k": 3,
+      "num_answerable": 34,
+      "recall@1": 0.9706,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.9853,
+      "dev_unanswerable_refusal_rate": 1.0,
+      "avg_latency_sec": 2.2585
+    },
+    {
+      "top_k": 5,
+      "num_answerable": 34,
+      "recall@1": 0.9706,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.9853,
+      "dev_unanswerable_refusal_rate": 1.0,
+      "avg_latency_sec": 1.987
+    }
+  ],
+  "frozen_config": {
+    "top_k": 3,
+    "rrf_k": 40,
+    "bm25_weight": 0.5,
+    "vector_weight": 0.5,
+    "rerank_candidates": 15,
+    "max_context_chars": 3000
+  }
+}

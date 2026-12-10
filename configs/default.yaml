@@ -1,0 +1,47 @@
+# Project Configuration for Bronze Artifact RAG QA System
+seed: 42
+
+paths:
+  kb_docs: data/kb_docs.jsonl
+  kb_chunks: data/kb_chunks.jsonl
+  kb_stats: data/kb_stats.json
+  dev_qa: data/dev_qa.jsonl
+  test_qa: data/test_qa.jsonl
+  qa_human_review: data/qa_human_review.csv
+  results_dir: results
+  figures_dir: results/figures
+  dev_tuning: results/dev_tuning.json
+  metrics_summary: results/metrics_summary.csv
+  ablation_results: results/ablation_results.csv
+  eval_human_audit: results/eval_human_audit.csv
+  error_cases: results/error_cases.md
+
+data:
+  hf_dataset: shunanhe/NPM-Artifact-Explanation-Benchmark
+  target_doc_count: 500
+  min_doc_count: 300
+  min_desc_chars: 60
+  chunk_size: 350
+  chunk_overlap: 60
+  dev_size: 40
+  dev_unanswerable: 6
+  test_size: 120
+  test_unanswerable: 18
+
+llm:
+  base_url: https://api.deepseek.com
+  model: deepseek-chat
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 512
+
+retrieval:
+  embedding_model: BAAI/bge-small-zh-v1.5
+  reranker_model: BAAI/bge-reranker-base
+  bge_query_prefix: "为这个句子生成表示以用于检索相关文章："
+  top_k: 5
+  rrf_k: 60
+  bm25_weight: 0.5
+  vector_weight: 0.5
+  rerank_candidates: 15
+  max_context_chars: 3000

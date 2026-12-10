@@ -1,0 +1,6 @@
+﻿method,top_k,recall@1,recall@3,recall@5,mrr,answer_accuracy,unanswerable_refusal_rate,citation_accuracy,evidence_support_rate,avg_latency_sec,avg_total_tokens
+Direct LLM,0,,,,,0.0098,0.5,,,2.2132,190.4
+BM25-RAG,3,0.902,0.9902,0.9902,0.9428,0.9118,1.0,0.9608,0.9216,1.2745,785.6
+Vector-RAG,3,0.8725,0.951,0.9706,0.9158,0.8725,1.0,0.9314,0.8824,1.1924,750.7
+Hybrid-RAG,3,0.9118,0.9804,0.9902,0.948,0.9118,1.0,0.951,0.9118,1.3255,773.8
+Hybrid+Rerank,3,0.9314,0.9902,1.0,0.96,0.9118,1.0,0.9706,0.9314,1.7807,814.8

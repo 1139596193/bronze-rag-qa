@@ -1,0 +1,31 @@
+{
+  "source_dataset": "shunanhe/NPM-Artifact-Explanation-Benchmark",
+  "total_scanned": 28826,
+  "total_bronze_filtered": 2298,
+  "num_docs": 500,
+  "num_chunks": 507,
+  "avg_doc_desc_chars": 151.55,
+  "avg_chunk_chars": 229.19,
+  "chunk_size": 350,
+  "chunk_overlap": 60,
+  "top_eras": {
+    "汉": 200,
+    "商晚期": 31,
+    "时代待订": 24,
+    "清": 24,
+    "战国": 18,
+    "东汉": 15,
+    "西周早期": 13,
+    "西周": 10,
+    "未详": 10,
+    "西周晚期": 9,
+    "唐": 9,
+    "明": 8,
+    "春秋": 7,
+    "西汉": 6,
+    "西周中期": 5
+  },
+  "top_categories": {
+    "铜器": 500
+  }
+}
